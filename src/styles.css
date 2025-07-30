@@ -1,0 +1,19 @@
+/* You can add global styles to this file, and also import other style files */
+
+.mouse-hover {
+  cursor: pointer;
+}
+
+form label {
+  font-weight: bold;
+  text-transform: uppercase;
+  color: cornflowerblue;
+
+}
+form input {
+font-weight: 500;
+}
+form input::placeholder {
+  color: #888;
+  font-weight: 300;
+}
