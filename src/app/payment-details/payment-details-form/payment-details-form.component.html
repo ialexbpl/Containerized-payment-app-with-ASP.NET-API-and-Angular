@@ -12,7 +12,7 @@
       #cardOwnerName="ngModel"
       name="cardOwnerName"
       [(ngModel)]="service.formData.cardOwnerName"
-    />
+      required/>
   </div>
 
   <div class="mb-3">
@@ -23,6 +23,9 @@
       #cardNumber="ngModel"
       name="cardNumber"
       [(ngModel)]="service.formData.cardNumber"
+      required
+      minlength="16"
+      maxlength="16"
     />
   </div>
 
@@ -36,6 +39,9 @@
         #securityCode="ngModel"
         name="securityCode"
         [(ngModel)]="service.formData.securityCode"
+        required
+        minlength="3"
+        maxlength="3"
       />
     </div>
 
@@ -47,6 +53,9 @@
         #expirationDate="ngModel"
         name="expirationDate"
         [(ngModel)]="service.formData.expirationDate"
+        required
+        minlength="5"
+        maxlength="5"
       />
     </div>
   </div>

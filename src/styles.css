@@ -17,3 +17,6 @@ form input::placeholder {
   color: #888;
   font-weight: 300;
 }
+form input.ng-invalid {
+  border-color: red;
+}

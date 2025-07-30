@@ -11,6 +11,7 @@ export class PaymentDetailService {
   url: string = environment.apiBaseUrl + '/PaymentDetail';
   list: PaymentDetail[] = [];
   formData: PaymentDetail = new PaymentDetail();
+  formSubmitted: boolean = false; // Flag to track if the form has been submitted
   constructor(private http: HttpClient) {}
 
   refreshList() {
@@ -26,10 +27,11 @@ export class PaymentDetailService {
   }
 
   postPaymentDetail() {
-    return this.http.post(this.url, this.formData);
+    return this.http.post(this.url, this.formData); // Sends the current form data to the API using a POST req
   }
   resetForm(form: NgForm) {
     form.form.reset();
-    this.formData= new PaymentDetail();
+    this.formData = new PaymentDetail();
+    this.formSubmitted  = false; // Reset formSubmitted to false after resetting the form
   }
 }
