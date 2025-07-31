@@ -29,6 +29,11 @@ export class PaymentDetailService {
   postPaymentDetail() {
     return this.http.post(this.url, this.formData); // Sends the current form data to the API using a POST req
   }
+
+ putPaymentDetail() {
+    return this.http.put(this.url+'/'+this.formData.paymentDetailId, this.formData); // Sends the current form data to the API using a POST req
+  }
+
   resetForm(form: NgForm) {
     form.form.reset();
     this.formData = new PaymentDetail();
