@@ -38,8 +38,16 @@ The project demonstrates how to run both the backend API and the frontend Angula
 
 ## 🐳 Running with Docker
 
-### 1 Devconnection needs to be arranged in json
-### 2 Build and start the containers
+
+### 1️⃣ Build and start the containers
 
 ```bash
 docker compose up --build
+
+2️⃣ Access the services
+Frontend (Angular + Nginx): http://localhost:4200
+
+Backend API (ASP.NET Core): http://localhost:5073
+
+🔒 Environment Variables
+Before running in production, update appsettings.json (Devconnection) in the API with your real credentials or use environment variables to avoid storing sensitive data in the repo.
