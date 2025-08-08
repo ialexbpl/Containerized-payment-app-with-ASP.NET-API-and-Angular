@@ -35,7 +35,7 @@ export class PaymentDetailService {
   }
 
 deletePaymentDetail(id: number) {
-    return this.http.delete(this.url+'/'+id); // Sends the current form data to the API using a POST req
+    return this.http.delete(this.url+'/'+id) // Sends the current form data to the API using a POST req
   }
 
 

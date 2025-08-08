@@ -3,6 +3,7 @@ import { PaymentDetailService } from '../shared/payment-detail.service';
 import { PaymentDetail } from '../shared/payment-detail.model';
 import { ToastrService } from 'ngx-toastr';
 
+
 @Component({
   selector: 'app-payment-details',
   standalone: false,
@@ -23,16 +24,16 @@ export class PaymentDetailsComponent implements OnInit {
   }
 
 onDelete(id: number) {
-  if(confirm('Are you sure you want to delete this record?')) {
-this.service.deletePaymentDetail(id)
-   this.service.putPaymentDetail().subscribe({
-      next: (res) => {
-        this.service.list = res as PaymentDetail[];
-        this.toastr.error('Deleted successfully');
-      },
-      error: (err) => {
-        console.log(err);
-      },
-    });
-}  
-}}
+if(confirm('Are you sure to delete this record ?')) {
+  this.service.deletePaymentDetail(id)
+  .subscribe({
+    next: res =>{
+      this.service.list = res as PaymentDetail[]
+      this.toastr.error('Deleted successfully', 'Payment Detail Register');
+    },
+    error: err => {console.log(err) }
+
+  });
+}
+}
+}
