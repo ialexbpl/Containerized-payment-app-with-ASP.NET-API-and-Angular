@@ -1,0 +1,6 @@
+@Payment_PracticeAPI_HostAddress = http://localhost:5073
+
+GET {{Payment_PracticeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

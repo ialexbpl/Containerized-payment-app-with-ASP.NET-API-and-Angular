@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\models\\paymentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:models\\paymentdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\migrations\\20250727160134_second migration model change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:migrations\\20250727160134_second migration model change.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\migrations\\20250725155813_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:migrations\\20250725155813_firstmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:controllers\\paymentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\payment_practiceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:payment_practiceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:models\\paymentdetailcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|c:\\users\\spart\\source\\repos\\payment_practiceapi\\migrations\\paymentdetailcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27666E13-6C53-4B13-A169-0677E9A3225E}|Payment_PracticeAPI.csproj|solutionrelative:migrations\\paymentdetailcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 814,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentDetails.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Models\\PaymentDetails.cs",
+              "RelativeDocumentMoniker": "Models\\PaymentDetails.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Models\\PaymentDetails.cs",
+              "RelativeToolTip": "Models\\PaymentDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T17:05:57.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T17:26:52.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250727160134_Second Migration Model Change.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\20250727160134_Second Migration Model Change.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250727160134_Second Migration Model Change.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\20250727160134_Second Migration Model Change.cs",
+              "RelativeToolTip": "Migrations\\20250727160134_Second Migration Model Change.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T16:01:35.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PaymentDetailController.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentDetailController.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Controllers\\PaymentDetailController.cs",
+              "RelativeToolTip": "Controllers\\PaymentDetailController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T16:49:48.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-24T17:30:12.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PaymentDetailContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\PaymentDetailContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\PaymentDetailContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\PaymentDetailContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\PaymentDetailContextModelSnapshot.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T16:01:55.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250725155813_FirstMigration.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\20250725155813_FirstMigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250725155813_FirstMigration.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Migrations\\20250725155813_FirstMigration.cs",
+              "RelativeToolTip": "Migrations\\20250725155813_FirstMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T15:58:13.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentDetailContext.cs",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeDocumentMoniker": "Models\\PaymentDetailContext.cs",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Models\\PaymentDetailContext.cs",
+              "RelativeToolTip": "Models\\PaymentDetailContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T17:20:10.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Payment_PracticeAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Payment_PracticeAPI.csproj",
+              "RelativeDocumentMoniker": "Payment_PracticeAPI.csproj",
+              "ToolTip": "C:\\Users\\spart\\source\\repos\\Payment_PracticeAPI\\Payment_PracticeAPI.csproj",
+              "RelativeToolTip": "Payment_PracticeAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-25T15:48:14.426Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 556,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

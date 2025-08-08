@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ./Payment_PracticeAPI
+    container_name: payment-api
+    ports:
+      - "5073:5000"   # Host port 5073 → Container port 5000 (ASP.NET listens here inside container)
+    networks: [appnet]
+
+  client:
+    build:
+      context: ./PaymentAppAngularUI
+    container_name: payment-client
+    ports:
+      - "4200:80"     # Host port 4200 → Container port 80 (Nginx listens here inside container)
+    depends_on: [api]
+    networks: [appnet]
+
+networks:
+  appnet:

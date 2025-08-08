@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "aly2ePRJFAef9kfCbPjN27rG+i0LPfxRS5Du2Q3LBtA=",
+  "Source": "Payment_PracticeAPI",
+  "BasePath": "_content/Payment_PracticeAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
